@@ -1,0 +1,28 @@
+{
+  "latent_dim": 768,
+  "hidden_dim": 1024,
+  "batch_size": 256,
+  "intra_steps": 1000,
+  "cross_steps": 1000,
+  "learning_rate": 0.0001,
+  "weight_decay": 1e-05,
+  "relation_samples": 256,
+  "transform_batch_size": 2048,
+  "log_every": 100,
+  "lambda_intra_adv": 0.1,
+  "lambda_instance": 1.0,
+  "lambda_intra_geometry": 5.0,
+  "lambda_intra_variance": 0.1,
+  "lambda_cross_adv": 1.0,
+  "lambda_cross_geometry": 2.0,
+  "lambda_cross_identity": 0.05,
+  "lambda_cross_variance": 0.1,
+  "wp": {
+    "num_clusters": 30,
+    "num_restarts": 30,
+    "batch_size": 10000,
+    "num_iterations": 100,
+    "num_workers": 4,
+    "num_threads": 4
+  }
+}
