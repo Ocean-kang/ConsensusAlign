@@ -1,0 +1,12 @@
+{
+  "name": "coco_stuff171",
+  "image_dir": "coco_stuff164k/images/val2017",
+  "mask_dir": "coco_stuff164k/annotations/val2017",
+  "split_file": null,
+  "image_ext": ".jpg",
+  "mask_ext": ".png",
+  "ignore_index": 255,
+  "mask_label_offset": 0,
+  "classes_from_mmseg": "COCOStuffDataset",
+  "label_map": null
+}

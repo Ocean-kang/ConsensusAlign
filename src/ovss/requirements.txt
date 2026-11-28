@@ -1,0 +1,5 @@
+# Install only missing optional packages. Do not reinstall torch here.
+Pillow
+transformers
+tqdm
+# torchvision must match the torch/CUDA build already installed in your environment.

@@ -1,0 +1,32 @@
+{
+  "name": "voc20",
+  "image_dir": "VOCdevkit/VOC2012/JPEGImages",
+  "mask_dir": "VOCdevkit/VOC2012/SegmentationClass",
+  "split_file": "VOCdevkit/VOC2012/ImageSets/Segmentation/val.txt",
+  "image_ext": ".jpg",
+  "mask_ext": ".png",
+  "ignore_index": 255,
+  "mask_label_offset": 1,
+  "classes": [
+    "aeroplane",
+    "bicycle",
+    "bird",
+    "boat",
+    "bottle",
+    "bus",
+    "car",
+    "cat",
+    "chair",
+    "cow",
+    "diningtable",
+    "dog",
+    "horse",
+    "motorbike",
+    "person",
+    "pottedplant",
+    "sheep",
+    "sofa",
+    "train",
+    "tvmonitor"
+  ]
+}
