@@ -1,0 +1,21 @@
+{
+  "experiment": "E2",
+  "description": "12 independent DINOv2 CLS-to-patch-attention weighted head feature views",
+  "vision_views": [
+    "head00",
+    "head01",
+    "head02",
+    "head03",
+    "head04",
+    "head05",
+    "head06",
+    "head07",
+    "head08",
+    "head09",
+    "head10",
+    "head11"
+  ],
+  "text_view": "mpnet_captions",
+  "num_pairs": 0,
+  "latent_dim": 768
+}

@@ -1,0 +1,9 @@
+{
+  "readout": "hybrid",
+  "tau": 0.1,
+  "attention_weight": 0.2,
+  "crop_size": 448,
+  "stride": 224,
+  "max_width": 2048,
+  "note": "Sliding-window geometry is inherited from ovss.inference. PAMR and attention cleaning are disabled."
+}

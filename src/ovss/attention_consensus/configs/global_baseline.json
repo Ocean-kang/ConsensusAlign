@@ -1,0 +1,8 @@
+{
+  "experiment": "E0",
+  "description": "DINOv2-B/14-Reg 448 mean(x_norm_patchtokens), matching the existing OVSS extraction pooling",
+  "vision_view": "global_mean_patch",
+  "text_view": "mpnet_captions",
+  "num_pairs": 0,
+  "latent_dim": 768
+}

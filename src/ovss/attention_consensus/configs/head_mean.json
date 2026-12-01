@@ -1,0 +1,8 @@
+{
+  "experiment": "E1",
+  "description": "L2-normalized arithmetic mean of 12 independent attention-head pooled features",
+  "vision_view": "mean_heads",
+  "text_view": "mpnet_captions",
+  "num_pairs": 0,
+  "latent_dim": 768
+}

@@ -26,3 +26,4 @@ smoke_output/
 .idea/
 .DS_Store
 data
+configs/attention_consensus/
