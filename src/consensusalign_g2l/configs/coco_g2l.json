@@ -1,0 +1,34 @@
+{
+  "name": "coco_g2l_global_teacher_dense_student",
+  "student": {
+    "vision_dim": 768,
+    "text_dim": 768,
+    "hidden_dim": 512,
+    "embed_dim": 256,
+    "head_mix": 0.5,
+    "mil_temperature": 0.07
+  },
+  "training": {
+    "epochs": 10,
+    "steps_per_epoch": 500,
+    "batch_size": 8,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "lambda_klot": 1.0,
+    "lambda_local": 0.5,
+    "teacher_epsilon": 0.05,
+    "student_epsilon": 0.1,
+    "sinkhorn_iterations": 50,
+    "min_teacher_confidence": 0.01,
+    "local_temperature": 0.1
+  },
+  "protocol": {
+    "strict_unpaired": true,
+    "vision_pool": "checkpoint.rows.vision",
+    "text_pool": "checkpoint.rows.text",
+    "pool_intersection": 0,
+    "teacher_frozen": true,
+    "vision_backbone_frozen": true,
+    "text_backbone_frozen": true
+  }
+}
