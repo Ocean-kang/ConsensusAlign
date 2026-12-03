@@ -1,0 +1,11 @@
+{
+  "name": "ade150",
+  "image_dir": "ade/ADEChallengeData2016/images/validation",
+  "mask_dir": "ade/ADEChallengeData2016/annotations/validation",
+  "split_file": null,
+  "image_ext": ".jpg",
+  "mask_ext": ".png",
+  "ignore_index": 255,
+  "mask_label_offset": 1,
+  "classes_file": "ade150.classes.json"
+}

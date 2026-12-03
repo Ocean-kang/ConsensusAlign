@@ -1,0 +1,11 @@
+{
+  "name": "context59",
+  "image_dir": "VOCdevkit/VOC2010/JPEGImages",
+  "mask_dir": "VOCdevkit/VOC2010/SegmentationClassContext",
+  "split_file": "VOCdevkit/VOC2010/ImageSets/SegmentationContext/val.txt",
+  "image_ext": ".jpg",
+  "mask_ext": ".png",
+  "ignore_index": 255,
+  "mask_label_offset": 1,
+  "classes_file": "context59.classes.json"
+}
